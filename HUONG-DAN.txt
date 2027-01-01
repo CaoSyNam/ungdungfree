@@ -1,0 +1,7 @@
+CÁCH 1 - GitHub (không cần cài Android Studio):
+1. Tạo kho (repository) mới trên github.com.
+2. Giải nén, tải toàn bộ nội dung trong thư mục QuanLyBanHang lên, giữ cả thư mục .github.
+3. Vào thẻ Actions > Build APK, chờ chạy xong, tải QuanLyBanHang-apk.
+4. Giải nén, chép app-debug.apk vào điện thoại (Android 10 trở lên) và cài đặt.
+
+CÁCH 2 - Android Studio: Open thư mục QuanLyBanHang, chờ đồng bộ, chọn Build > Build APK(s).
